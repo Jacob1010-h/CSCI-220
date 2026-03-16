@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/run-tests.dir/link.d "CMakeFiles/run-tests.dir/tests/tests.cpp.o" "CMakeFiles/run-tests.dir/tests/tests-setup.cpp.o" -o run-tests  lib/libgtest_main.a lib/libgtest.a

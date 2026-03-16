@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jacobh/Documents/CSCI-220/2P-Hashtable/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
