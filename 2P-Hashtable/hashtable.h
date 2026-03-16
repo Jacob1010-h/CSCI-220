@@ -32,11 +32,8 @@ public:
     bool contains(const T& key);
     size_t size();
 
-    // diagnostic functions
     double load_factor();
 
-    // convenience method, invokes the "hash" template parameter
-    // function object to get a hash code
     static size_t hash(const T &key) {
         H h;
         return h(key);
